@@ -1,0 +1,99 @@
+/* ── Reset e base ─────────────────────────────────────── */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f0f2f5;color:#1a1a1a;font-size:14px}
+a{color:#e63946;text-decoration:none}
+a:hover{text-decoration:underline}
+code{font-family:monospace;background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:12px}
+
+/* ── Topbar ───────────────────────────────────────────── */
+.topbar{background:#1a1a2e;color:#fff;padding:0 32px;display:flex;justify-content:space-between;align-items:center;height:56px;position:sticky;top:0;z-index:100}
+.topbar .marca{font-size:20px;font-weight:bold;color:#e63946;letter-spacing:1px}
+.topbar nav a{color:#ccc;margin-left:22px;font-size:13px;transition:color .2s}
+.topbar nav a:hover,.topbar nav a.ativo{color:#fff;text-decoration:none}
+.topbar .carrinho-icon{background:#e63946;color:#fff;border-radius:20px;padding:4px 14px;font-size:13px;margin-left:22px}
+.topbar .carrinho-icon:hover{background:#c62b36;text-decoration:none}
+.topbar .user-info{font-size:12px;color:#aaa;margin-left:16px}
+
+/* ── Layout ───────────────────────────────────────────── */
+.container{max-width:1080px;margin:28px auto;padding:0 20px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+
+/* ── Card ─────────────────────────────────────────────── */
+.card{background:#fff;border-radius:10px;padding:22px 26px;box-shadow:0 1px 4px rgba(0,0,0,.07)}
+.card h2{font-size:15px;margin-bottom:14px;border-left:3px solid #e63946;padding-left:10px}
+
+/* ── Produto card ─────────────────────────────────────── */
+.prod-card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,.07);display:flex;flex-direction:column;position:relative;transition:box-shadow .2s}
+.prod-card:hover{box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.prod-emoji{font-size:48px;text-align:center;margin-bottom:12px}
+.prod-cat{font-size:11px;color:#aaa;text-transform:uppercase;letter-spacing:.05em}
+.prod-nome{font-size:15px;font-weight:bold;margin:4px 0;color:#1a1a2e}
+.prod-desc{font-size:12px;color:#888;line-height:1.5;margin-bottom:10px;flex:1}
+.prod-avaliacao{font-size:13px;color:#f4a261;margin-bottom:8px}
+.prod-preco{font-size:22px;font-weight:bold;color:#e63946;margin-bottom:12px}
+.prod-badge{position:absolute;top:12px;right:12px;background:#e63946;color:#fff;font-size:10px;padding:3px 8px;border-radius:20px}
+.prod-badge.warn{background:#f4a261}
+.prod-indisponivel{opacity:.45;pointer-events:none}
+
+/* ── Botões ───────────────────────────────────────────── */
+.btn{display:inline-block;padding:9px 20px;border-radius:6px;font-size:13px;border:none;cursor:pointer;transition:background .2s}
+.btn-primary{background:#e63946;color:#fff}
+.btn-primary:hover{background:#c62b36;text-decoration:none;color:#fff}
+.btn-secondary{background:#1a1a2e;color:#fff}
+.btn-secondary:hover{background:#111;text-decoration:none;color:#fff}
+.btn-outline{background:transparent;border:1px solid #e63946;color:#e63946}
+.btn-outline:hover{background:#fdecea;text-decoration:none}
+.btn-danger{background:#e63946;color:#fff}
+.btn-sm{padding:5px 12px;font-size:12px}
+.btn-block{display:block;width:100%;text-align:center}
+
+/* ── Formulários ──────────────────────────────────────── */
+.form-group{margin-bottom:14px}
+.form-group label{display:block;font-size:12px;color:#888;margin-bottom:5px;font-weight:bold;text-transform:uppercase;letter-spacing:.04em}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:9px 12px;border:1px solid #ddd;border-radius:6px;font-size:14px;outline:none;transition:border .2s}
+.form-group input:focus,.form-group select:focus{border-color:#e63946}
+.form-group textarea{resize:vertical;min-height:80px}
+
+/* ── Alertas ──────────────────────────────────────────── */
+.alerta{padding:10px 16px;border-radius:6px;margin-bottom:14px;font-size:13px}
+.alerta-ok{background:#e8f8f5;color:#2a9d8f;border-left:3px solid #2a9d8f}
+.alerta-err{background:#fdecea;color:#e63946;border-left:3px solid #e63946}
+.alerta-warn{background:#fff3e0;color:#e67e22;border-left:3px solid #f4a261}
+.alerta-info{background:#e8eaf6;color:#3949ab;border-left:3px solid #3949ab}
+
+/* ── Tabelas ──────────────────────────────────────────── */
+table{width:100%;border-collapse:collapse}
+th{background:#f8f8f8;text-align:left;padding:9px 12px;font-size:12px;color:#888;border-bottom:1px solid #eee}
+td{padding:9px 12px;border-bottom:1px solid #f5f5f5;vertical-align:middle}
+tr:last-child td{border:none}
+tr:hover td{background:#fafafa}
+
+/* ── Carrinho ─────────────────────────────────────────── */
+.carr-item{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #f0f0f0}
+.carr-item:last-child{border:none}
+.carr-emoji{font-size:28px;margin-right:12px}
+.carr-info{flex:1}
+.carr-nome{font-weight:bold;font-size:14px}
+.carr-preco{font-size:12px;color:#888;margin-top:2px}
+.carr-total-line{display:flex;justify-content:space-between;padding:7px 0;font-size:14px}
+.carr-total-line.bold{font-weight:bold;font-size:17px;border-top:2px solid #eee;margin-top:6px;padding-top:10px}
+
+/* ── Qty input ────────────────────────────────────────── */
+.qty-wrap{display:flex;align-items:center;gap:6px}
+.qty-wrap input{width:50px;text-align:center;padding:4px 6px;border:1px solid #ddd;border-radius:4px}
+
+/* ── Hero ─────────────────────────────────────────────── */
+.hero{background:#1a1a2e;color:#fff;padding:48px 32px;border-radius:10px;margin-bottom:24px;text-align:center}
+.hero h1{font-size:32px;margin-bottom:8px}
+.hero p{color:#aaa;font-size:16px;margin-bottom:20px}
+
+/* ── Footer ───────────────────────────────────────────── */
+.footer{text-align:center;padding:28px;color:#aaa;font-size:12px;margin-top:32px;border-top:1px solid #e0e0e0}
+
+/* ── Imagens de produto ───────────────────────────────── */
+.prod-img{width:100%;height:180px;object-fit:contain;border-radius:8px;background:#f8f8f8;padding:8px;display:block}
+.prod-img-grande{width:100%;height:320px;object-fit:contain;border-radius:10px;background:#f8f8f8;padding:16px;display:block}
+.prod-emoji-fallback{font-size:48px;text-align:center;display:block;padding:16px 0}
+.prod-img-m {width:100%;height:130px;object-fit:contain;border-radius:8px;background:#f8f8f8;padding:8px;display:block}
